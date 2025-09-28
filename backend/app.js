@@ -9,6 +9,7 @@ const locationsRouter = require('./src/routes/locations');
 const categoriesRouter = require('./src/routes/categories');
 const brandsRouter = require('./src/routes/brands');
 const uploadRouter = require('./src/routes/upload');
+const backupRouter = require('./src/routes/backup');
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -30,6 +31,7 @@ app.use('/api/locations', locationsRouter);
 app.use('/api/categories', categoriesRouter);
 app.use('/api/brands', brandsRouter);
 app.use('/api/upload', uploadRouter);
+app.use('/api/backup', backupRouter);
 
 // Health check endpoint
 app.get('/api/health', (req, res) => {
